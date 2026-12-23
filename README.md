@@ -80,7 +80,7 @@ The SCSS filename and folder shown above are illustrative. Update them to match 
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/YOUR-USERNAME/YOUR-REPOSITORY.git
+git clone https://github.com/rubensanfern-boop/NFT-Market-Store.git
 cd YOUR-REPOSITORY
 ```
 
